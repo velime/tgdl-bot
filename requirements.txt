@@ -1,0 +1,4 @@
+aiogram[proxy]>=3.20
+yt-dlp[default,curl-cffi]
+deno
+gallery-dl

@@ -1,0 +1,5 @@
+.env
+emoji.json
+sent.json
+__pycache__/
+venv/
